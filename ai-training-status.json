@@ -3,7 +3,7 @@
   "formatVersion": 1,
   "repository": "The-Double-G/btdb-js",
   "branch": "main",
-  "publishedAt": "2026-12-05T23:01:44.361Z",
+  "publishedAt": "2026-12-06T03:46:57.794Z",
   "current": {
     "runId": 47574486631,
     "runNumber": 338,
@@ -20,9 +20,9 @@
       "jobs": {
         "total": 21,
         "queued": 0,
-        "inProgress": 20,
-        "completed": 1,
-        "succeeded": 1,
+        "inProgress": 10,
+        "completed": 11,
+        "succeeded": 11,
         "failed": 0,
         "cancelled": 0,
         "skipped": 0
@@ -31,8 +31,8 @@
         "training": {
           "total": 20,
           "queued": 0,
-          "inProgress": 20,
-          "succeeded": 0,
+          "inProgress": 10,
+          "succeeded": 10,
           "failed": 0,
           "cancelled": 0,
           "skipped": 0
