@@ -3,26 +3,26 @@
   "formatVersion": 1,
   "repository": "The-Double-G/btdb-js",
   "branch": "main",
-  "publishedAt": "2026-12-27T23:43:55.499Z",
+  "publishedAt": "2026-12-28T03:05:54.475Z",
   "current": {
     "runId": 52189866593,
     "runNumber": 390,
     "runAttempt": 1,
-    "state": "requested",
+    "state": "in_progress",
     "conclusion": null,
     "headSha": "658307012b1c83869f011de7601704d3937c7659",
     "url": "https://github.com/The-Double-G/btdb-js/actions/runs/52189866593",
     "createdAt": "2026-12-27T23:43:26.000Z",
     "startedAt": "2026-12-27T23:43:26.000Z",
-    "updatedAt": "2026-12-27T23:43:49.000Z",
+    "updatedAt": "2026-12-27T23:44:12.000Z",
     "phase": "training",
     "projection": {
       "jobs": {
         "total": 21,
-        "queued": 20,
-        "inProgress": 0,
-        "completed": 1,
-        "succeeded": 1,
+        "queued": 0,
+        "inProgress": 18,
+        "completed": 3,
+        "succeeded": 3,
         "failed": 0,
         "cancelled": 0,
         "skipped": 0
@@ -30,9 +30,9 @@
       "workers": {
         "training": {
           "total": 20,
-          "queued": 20,
-          "inProgress": 0,
-          "succeeded": 0,
+          "queued": 0,
+          "inProgress": 18,
+          "succeeded": 2,
           "failed": 0,
           "cancelled": 0,
           "skipped": 0
