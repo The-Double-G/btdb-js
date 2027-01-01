@@ -3,48 +3,48 @@
   "formatVersion": 1,
   "repository": "The-Double-G/btdb-js",
   "branch": "main",
-  "publishedAt": "2027-01-01T10:15:23.045Z",
+  "publishedAt": "2027-01-01T12:32:36.394Z",
   "current": {
-    "runId": 53085364855,
-    "runNumber": 400,
+    "runId": 53138881093,
+    "runNumber": 401,
     "runAttempt": 1,
-    "state": "completed",
-    "conclusion": "cancelled",
+    "state": "requested",
+    "conclusion": null,
     "headSha": "658307012b1c83869f011de7601704d3937c7659",
-    "url": "https://github.com/The-Double-G/btdb-js/actions/runs/53085364855",
-    "createdAt": "2027-01-01T03:58:15.000Z",
-    "startedAt": "2027-01-01T03:58:15.000Z",
-    "updatedAt": "2027-01-01T09:58:56.000Z",
-    "phase": "completed",
+    "url": "https://github.com/The-Double-G/btdb-js/actions/runs/53138881093",
+    "createdAt": "2027-01-01T12:32:13.000Z",
+    "startedAt": "2027-01-01T12:32:13.000Z",
+    "updatedAt": "2027-01-01T12:32:31.000Z",
+    "phase": "training",
     "projection": {
       "jobs": {
-        "total": 28,
-        "queued": 0,
-        "inProgress": 0,
-        "completed": 28,
-        "succeeded": 17,
+        "total": 21,
+        "queued": 3,
+        "inProgress": 17,
+        "completed": 1,
+        "succeeded": 1,
         "failed": 0,
-        "cancelled": 4,
-        "skipped": 7
+        "cancelled": 0,
+        "skipped": 0
       },
       "workers": {
         "training": {
           "total": 20,
-          "queued": 0,
-          "inProgress": 0,
-          "succeeded": 16,
+          "queued": 3,
+          "inProgress": 17,
+          "succeeded": 0,
           "failed": 0,
-          "cancelled": 4,
+          "cancelled": 0,
           "skipped": 0
         },
         "evaluation": {
-          "total": 1,
+          "total": 0,
           "queued": 0,
           "inProgress": 0,
           "succeeded": 0,
           "failed": 0,
           "cancelled": 0,
-          "skipped": 1
+          "skipped": 0
         }
       }
     }
